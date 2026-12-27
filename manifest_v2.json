@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "一颗霓虹爱心落在蓝色云朵上，星光从两侧跃起。冰蓝和淡紫的透亮数字，把夜空分成小时和分钟。\n\n顶部显示月日，冰蓝数字显示小时，淡紫数字显示分钟。息屏时保留轮廓时间和爱心。",
+    "icon" : "media/icon.png",
+    "id" : "979821049476",
+    "name" : "心动云端",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
